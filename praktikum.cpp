@@ -35,12 +35,3 @@ int main() {
     // 1. Membuat object "elektronik"
     Barang elektronik("Smartphone Flagship", 15, "Elektronik", "10 Februari 2026");
 
-    // 2. Membuat object "nonElektronik"
-    Barang nonElektronik("Sepatu Lari", 30, "Pakaian/Sport", "20 Maret 2026");
-
-    // Memanggil method untuk masing-masing object
-    elektronik.tampilkanSpesifikasi();
-    nonElektronik.tampilkanSpesifikasi();
-
-    return 0;
-}
