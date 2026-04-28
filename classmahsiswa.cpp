@@ -1,13 +1,8 @@
-#include <iostream>
-#include <string>
 
-using namespace std;
+    void printData()
+    {
+        cout << "NIM: " << NIM << endl;
+        cout << "NAMA: " << nama << endl;
+        cout << "NILAI: " << nilai << endl; 
+    }
 
-class mahasiswa 
-{
-public:
-     int nim;
-     string nama;
-     float nilai;
-
-}:
