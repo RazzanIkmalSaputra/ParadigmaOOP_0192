@@ -1,8 +1,3 @@
 
-    void printData()
-    {
-        cout << "NIM: " << NIM << endl;
-        cout << "NAMA: " << nama << endl;
-        cout << "NILAI: " << nilai << endl; 
-    }
+    Mahasiswa mhs; // deklarasi objek mhs dari class mahasiswa
 
