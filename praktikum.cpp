@@ -12,3 +12,12 @@ public:
     string kategori;
     string tanggalProduksi;
 
+    // Constructor untuk menginisialisasi data barang
+    Barang(string n, int j, string k, string t) {
+        nama = n;
+        jumlah = j;
+        kategori = k;
+        tanggalProduksi = t;
+    }
+
+ 
